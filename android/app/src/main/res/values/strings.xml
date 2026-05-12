@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SkillGap AI</string>
+    <string name="title_activity_main">SkillGap AI</string>
+    <string name="package_name">com.skillgap.ai</string>
+    <string name="custom_url_scheme">com.skillgap.ai</string>
+</resources>

@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: oklch(0.6 0.2 250);
+    --color-primary-foreground: oklch(0.98 0.01 250);
+    --color-secondary: oklch(0.4 0.15 250);
+    --color-accent: oklch(0.7 0.2 300);
+    --color-background: oklch(0.12 0.02 250);
+    --color-foreground: oklch(0.95 0.01 250);
+    --color-card: oklch(0.16 0.03 250);
+    --color-card-foreground: oklch(0.95 0.01 250);
+    --color-border: oklch(0.25 0.03 250 / 0.5);
+    
+    --gradient-primary: linear-gradient(135deg, oklch(0.6 0.2 250), oklch(0.4 0.15 250));
+    --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    
+    --shadow-glow: 0 0 20px oklch(0.6 0.2 250 / 0.3);
+  }
+}
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  min-height: 100vh;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass {
+  background: var(--gradient-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+}
+
+.glass-card {
+  background: oklch(0.18 0.03 250 / 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid oklch(0.3 0.04 250 / 0.4);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.text-gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-hover:hover {
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.35 0.04 250);
+}
